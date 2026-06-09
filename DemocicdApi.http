@@ -1,0 +1,6 @@
+@DemocicdApi_HostAddress = http://localhost:5204
+
+GET {{DemocicdApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
